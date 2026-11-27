@@ -1,0 +1,6 @@
+{
+  "name": "professional",
+  "description": "بيئة تطوير برمجية احترافية متكاملة شبيهة بـ Visual Studio Code لإنشاء وتشغيل مشاريع PHP وHTML وCSS وJavaScript مع خادم محلي، محرر متقدم وإضافات للغات، وقاعدة بيانات SQLite PDO.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

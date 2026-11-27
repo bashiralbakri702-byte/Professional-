@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">professional</string>
+    <string name="projects_title">مساحات العمل</string>
+    <string name="create_project">إنشاء مشروع جديد</string>
+    <string name="import_folder">استيراد مجلد مشروع</string>
+    <string name="import_zip">استيراد ملف ZIP</string>
+    <string name="remote_servers">الخوادم الخارجية</string>
+    <string name="start_server">تشغيل الخادم</string>
+    <string name="stop_server">إيقاف الخادم</string>
+    <string name="save_and_run">حفظ وتشغيل</string>
+    <string name="tab_editor">المحرر</string>
+    <string name="tab_preview">المعاينة</string>
+    <string name="tab_console">السجل</string>
+    <string name="tab_database">SQLite</string>
+    <string name="tab_settings">الإعدادات</string>
+</resources>
